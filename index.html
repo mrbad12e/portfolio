@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Trọng Nghĩa - Web Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">NTN</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Nguyễn Trọng Nghĩa</h1>
+            <p class="hero-subtitle">WEB DEVELOPER INTERN</p>
+            <p class="hero-description">
+                As an introverted person who is quiet and enjoys programming, I have experience
+                in project development and management. In the next 3 to 5 years, I aspire to
+                become a Web Developer with in-depth knowledge of web technologies.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-info">
+                    <div class="info-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Education</h3>
+                        <p class="education-degree">Information and Communication Technology</p>
+                        <p class="education-school">Hanoi University of Science and Technology</p>
+                        <p class="education-period">2021 - 2026</p>
+                        <p class="education-gpa">GPA: 2.63/4.0</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Interests</h3>
+                        <p class="interests-text">Code is passionate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database Management</h3>
+                    <div class="skill-tags">
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Front-End Technology</h3>
+                    <div class="skill-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Back-End Technology</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Bun</span>
+                        <span class="tag">NodeJs</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">Django</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>Project Management</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Github</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="tag">English</span>
+                        <span class="tag">Japanese</span>
+                        <span class="tag">Vietnamese</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Other Skills</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Teamwork</span>
+                        <span class="tag">Tech-lead</span>
+                        <span class="tag">Problem solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <span class="project-badge">Fullstack Developer</span>
+                    </div>
+                    <h3 class="project-title">Media E-Commerce Web Application</h3>
+                    <p class="project-description">
+                        A multi-role e-commerce platform for selling media products (CDs, books, vinyl records)
+                        with payment integration and role-based access control.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Bun</span>
+                        <span class="tech-tag">VNPAY API</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Architected a role-based access control (RBAC) system supporting three user roles: End User, Product Manager, and Admin</li>
+                        <li>Integrated VNPAY payment gateway (sandbox environment) to handle secure online checkout and transaction simulation</li>
+                        <li>Implemented shopping cart, order tracking, and checkout flow for the End User experience</li>
+                    </ul>
+                    <div class="project-footer">
+                        <a href="https://drive.google.com/file/d/1DAj-0Ah3rpl1xmvTs5sbZLcBt5mlrr66/view" target="_blank" class="demo-link">
+                            <i class="fas fa-play-circle"></i> Watch Demo Video
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <span class="project-badge">Fullstack Developer & DevOps</span>
+                    </div>
+                    <h3 class="project-title">Family Business Management System</h3>
+                    <p class="project-description">
+                        A self-hosted product management web application inspired by Sapo POS,
+                        deployed on personal infrastructure and accessible remotely. Mobile companion app currently under development.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Bun</span>
+                        <span class="tech-tag">Raspberry Pi 4</span>
+                        <span class="tech-tag">Custom DNS</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Built a product management module with full CRUD operations tailored to Product Manager workflows</li>
+                        <li>Implemented binary image storage in the database with dynamic rendering on the web frontend</li>
+                        <li>Self-deployed on Raspberry Pi 4, configuring the full server stack from scratch via CLI</li>
+                        <li>Configured custom DNS and network routing to enable secure remote access via a persistent public URL</li>
+                        <li>Currently developing a cross-platform mobile application to extend the system's accessibility</li>
+                    </ul>
+                    <div class="project-footer">
+                        <a href="https://drive.google.com/file/d/17WE55GjH0WCY0Glvjsu58RKdf8YCgNfc/view" target="_blank" class="demo-link">
+                            <i class="fas fa-play-circle"></i> Watch Demo Video
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <span class="project-badge">Linux Server Administration</span>
+                    </div>
+                    <h3 class="project-title">OpenCart Self-Hosted Deployment</h3>
+                    <p class="project-description">
+                        Independently deployed an OpenCart e-commerce instance on a home server (Raspberry Pi 4).
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Raspberry Pi 4</span>
+                        <span class="tech-tag">Linux</span>
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Independently deployed an OpenCart e-commerce instance on a home server</li>
+                        <li>Covering web server setup, PHP configuration, MySQL initialization, and dependency management via CLI</li>
+                        <li>Demonstrated practical skills in Linux server administration and end-to-end production deployment</li>
+                    </ul>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <span class="project-badge">DevOps</span>
+                    </div>
+                    <h3 class="project-title">Medical Oxygen Station Monitor</h3>
+                    <p class="project-description">
+                        IoT monitoring system for tracking oxygen levels with real-time alerts and data logging.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">ESP8266</span>
+                        <span class="tech-tag">Google Sheets API</span>
+                        <span class="tech-tag">ntfy</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Developed ESP8266 firmware to read oxygen concentration from sensors and transmit readings over Wi-Fi</li>
+                        <li>Automated real-time data logging to Google Sheets via API for continuous record-keeping and monitoring</li>
+                        <li>Integrated ntfy push notification service to alert users on mobile devices when oxygen levels fall below thresholds</li>
+                    </ul>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <span class="project-badge">DevOps</span>
+                    </div>
+                    <h3 class="project-title">Remote Garage Door Controller</h3>
+                    <p class="project-description">
+                        Web-based IoT controller for remote garage door operation.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">ESP8266</span>
+                        <span class="tech-tag">HTTP Web Interface</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Built a lightweight web-based control panel served directly from the ESP8266 microcontroller</li>
+                        <li>Implemented HTTP command handling for real-time remote operation of a roller garage door</li>
+                        <li>Configured for low-latency, reliable operation across local and remote network environments</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>0944700627</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>nguyensapnghia@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p><a href="https://github.com/mrbad12e" target="_blank">github.com/mrbad12e</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Hai Ba Trung, Ha Noi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Nguyễn Trọng Nghĩa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
